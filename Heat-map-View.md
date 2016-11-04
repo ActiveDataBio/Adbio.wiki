@@ -1,4 +1,4 @@
-##What is the Heat map?<img align="right" src="https://github.com/ActiveDataBio/adbio_tutorial/blob/master/wiki/images/heatmap.PNG" width="512">
+##What is the Heat map?<img align="right" src="./wiki/images/heatmap.PNG" width="512">
 
 A heat map is a graphical representation of data where the individual values contained in a matrix are represented as colors. Following convention, colors are scaled blue to red representing low to high abundance of the measurement. See here or here for literature about heat maps in biological data analysis.
 
