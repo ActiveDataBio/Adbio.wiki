@@ -17,4 +17,4 @@ Active Data Biology is designed to run on [Chrome](http://chrome.com). However i
 
 To run Adbio server see [[Program access]]  
 For help developing new visualizations see [[Useful code for Creating a New Visualization]]
-
+For more information about contributing to Adbio refer to [Contributing guide](https://github.com/ActiveDataBio/Adbio/blob/master/.github/CONTRIBUTING.md)
