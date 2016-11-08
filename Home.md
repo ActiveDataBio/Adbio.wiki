@@ -16,5 +16,5 @@ The Active Data Biology was created at the Pacific Northwest National Laboratory
 Active Data Biology is designed to run on [Chrome](http://chrome.com). However it may run on other browsers with no ill effect. If you encounter visual or technical issues on a different browser please try using [Chrome](http://chrome.com). If the issue remains please create an issue [here](https://github.com/ActiveDataBio/adbio_tutorial/issues). Please be specific when describing the problem and include screen shots if possible. Active Data Biology does not run on Internet Explorer(IE) because of several technologies that IE does not support.
 
 To run Adbio server see [[Program access]]  
-For help developing new visualizations see [[Useful code for Creating a New Visualization]]
+For help developing new visualizations see [[Useful code for Creating a New Visualization]]  
 For more information about contributing to Adbio refer to [Contributing guide](https://github.com/ActiveDataBio/Adbio/blob/master/.github/CONTRIBUTING.md)
