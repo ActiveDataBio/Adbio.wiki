@@ -1,6 +1,6 @@
 Welcome to the Adbio wiki!
 
-Active Data Biology(Adbio) is a visual analytic tool that allows data exploration within familiar biological contexts. The tool suite is focused on fluid navigation and easy collaboration with two main tools: [[Heat map View]], [[Pathway View]]. Each tool displays project data in a different way and lets domain experts explore data within a visual context that is familiar and productive. The Active Data Biology is designed to be a shareable thought space. All data and analyses are versioned and backed at [Github](https://github.com).
+Active Data Biology(Adbio) is a visual analytic tool that allows data exploration within familiar biological contexts. The tool suite is focused on fluid navigation and easy collaboration with two main tools: [[Heat map View]], [[Pathway View]]. Each tool displays project data in a different way and lets domain experts explore data within a visual context that is familiar and productive. The Active Data Biology is designed to be a shareable thought space. All data and analyses are versioned and backed on [Git](https://en.wikipedia.org/wiki/Git) using some wrapper like [Github](https://github.com) or [Bitbucket](https://bitbucket.org).
 
 The Active Data Biology was created at the Pacific Northwest National Laboratory, using internal Laboratory Directed Research and Development funds (LDRD).
 
