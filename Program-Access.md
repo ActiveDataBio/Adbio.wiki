@@ -11,17 +11,18 @@ repo={"host":"https://github.com"\,"repos":["ActiveDataBio/ADB-User-Study.git"\,
 Each git host will need a line starting with ```repo```. The json has 3 properties host,repos, and api. The host is git host(e.g. github.com, bitbucket.com), repos is an array of strings that represent the path to the git file for the repository. Api is how to access the api for the git host.
 
 ###Run
-The first method for running the Adbio is to use Docker. This requires Windows version greater than 7, Linux, or IOS.
+The first method for running the Adbio is to use Docker. Window version less than 8 use the docker toolbox.
 * Download and Install [Docker](https://www.docker.com/)  
 * Download the Adbio Docker image(link coming soon)
 
-From the command line run:
+From the docker VM command line run:
 (subject to change)
 ```
-docker build <path to docker image>
-docker run -p 8080:8080 -v <path to repo.properties>:/repo.properties -t springio/adbio-docker
+docker load -i <path to docker image>
+docker run -p 80:8080 -v /c/Users/Public/conf:/conf -t springio/adbio-docker
 ```
-once finished use a web browser to connect to the server with ```localhost:8080``` in the address bar or from another computer with ```<computer name and domain or ip of host computer>:8080```
+The docker VM will display the ip address when it starts, if it's different than the default below use it in the address bar.  
+once finished use a web browser to connect to the server with (Default)```192.168.99.100``` in the address bar or from another computer with ```<computer name and domain or ip of host computer>```
 
 The other method is the same procedure as a developer
 ##Developer
