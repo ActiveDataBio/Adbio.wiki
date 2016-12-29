@@ -13,8 +13,8 @@ Each git host will need a line starting with ```repo```. The json has 3 properti
 ###Run
 The first method for running the Adbio is to use Docker. Window version less than 8 use the docker toolbox.
 * Download and Install [Docker](https://www.docker.com/)  
-* Download the Adbio Docker image(link coming soon)
-* Download the default repo.properties file. If using windows version less than 8 place repo.properties file in c:\Users\Public\conf, create the folder if necessary.  
+* Download the [Adbio Docker image](https://github.com/ActiveDataBio/Adbio/releases/download/v1.0/adbio.tar)
+* Download the [default repo.properties file](https://github.com/ActiveDataBio/Adbio/releases/download/v1.0/repo.properties). Place the repo.properties file in c:\Users\Public\conf, create the folder if necessary.  
 
 From the docker VM command line run:
 (subject to change)
