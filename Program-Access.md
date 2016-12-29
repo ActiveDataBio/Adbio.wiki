@@ -11,6 +11,7 @@ repo={"host":"https://github.com"\,"repos":["ActiveDataBio/ADB-User-Study.git"\,
 Each git host will need a line starting with ```repo```. The json has 3 properties host,repos, and api. The host is git host(e.g. github.com, bitbucket.com), repos is an array of strings that represent the path to the git file for the repository. Api is how to access the api for the git host.
 
 ###Run
+####Windows
 The first method for running the Adbio is to use Docker. Window version less than 8 use the docker toolbox.
 * Download and Install [Docker](https://www.docker.com/)  
 * Download the [Adbio Docker image](https://github.com/ActiveDataBio/Adbio/releases/download/v1.0/adbio.tar)
@@ -24,6 +25,20 @@ docker run -p 80:8080 -v /c/Users/Public/conf:/conf -t springio/adbio-docker
 ```
 The docker VM will display the ip address when it starts, if it's different than the default below use it in the address bar.  
 once finished use a web browser to connect to the server with (Default)```192.168.99.100``` in the address bar or from another computer with ```<computer name and domain or ip of host computer>```
+####Linux or IOs
+The first method for running the Adbio is to use Docker.
+* Download and Install [Docker](https://www.docker.com/)  
+* Download the [Adbio Docker image](https://github.com/ActiveDataBio/Adbio/releases/download/v1.0/adbio.tar)
+* Download the [default repo.properties file](https://github.com/ActiveDataBio/Adbio/releases/download/v1.0/repo.properties).  
+From the docker VM command line run:
+(subject to change)
+```
+docker load -i <path to docker image>
+docker run -p 80:8080 -v <path to repo.properties containing folder>:/conf -t springio/adbio-docker
+```
+The docker VM will display the ip address when it starts, if it's different than the default below use it in the address bar.  
+once finished use a web browser to connect to the server with (Default)```192.168.99.100``` in the address bar or from another computer with ```<computer name and domain or ip of host computer>```
+
 
 The other method is the same procedure as a developer
 ##Developer
